@@ -115,6 +115,25 @@ body:has(.home-article-list) {
   outline-offset: 2px;
 }
 
+.article-category-back {
+  margin-top: 2rem;
+}
+
+.article-category-back a {
+  color: var(--site-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.article-category-back a:hover {
+  text-decoration: underline;
+}
+
+.article-category-back a:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 2px;
+}
+
 @media (max-width: 40rem) {
   .content:has(> .article-content-panel) {
     padding: 1.25rem 1.25rem 2rem;

@@ -1,0 +1,7 @@
+{{- if eq .Kind "page" -}}
+  {{- with .CurrentSection -}}
+    <nav class="article-category-back" aria-label="カテゴリの記事一覧へ戻る">
+      <a href="{{ .RelPermalink }}">← {{ .Title }}に戻る</a>
+    </nav>
+  {{- end -}}
+{{- end -}}
