@@ -18,6 +18,7 @@ tags:
 ## 必要なもの
 
 - 3色端子もしくはS端子で出力できるゲーム機
+
 | 3色端子ケーブル | S端子ケーブル |
 | --- | --- |
 | <img src="rca-cable.jpg" alt="黄・白・赤の3色端子ケーブル" width="150" style="max-width: 100%; height: auto;" data-zoomable loading="lazy"> | <img src="s-video-cable.jpg" alt="S端子と赤・白の音声端子を備えたケーブル" width="150" style="max-width: 100%; height: auto;" data-zoomable loading="lazy"> |
