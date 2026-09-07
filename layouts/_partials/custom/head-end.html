@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="IAmd7iR_NLplIS3GdsYKuWITzosLtZbTYFm4L19JdK8" />
 {{- with resources.Get "css/theme.css" -}}
   {{- $themeCss := . | minify | fingerprint -}}
   <link rel="stylesheet" href="{{ $themeCss.RelPermalink }}" integrity="{{ $themeCss.Data.Integrity }}" />
