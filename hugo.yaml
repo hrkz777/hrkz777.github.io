@@ -10,9 +10,16 @@ hasCJKLanguage: true
 cleanDestinationDir: true
 
 outputs:
-  home: [html]
+  home: [html, textSitemap]
   page: [html, markdown]
   section: [html, rss]
+
+outputFormats:
+  textSitemap:
+    baseName: sitemap
+    mediaType: text/plain
+    isPlainText: true
+    notAlternative: true
 
 markup:
   tableOfContents:
