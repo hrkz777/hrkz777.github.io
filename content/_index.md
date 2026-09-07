@@ -9,6 +9,8 @@ layout: hextra-home
 
 {{< home-article-list section="obs" title="OBS設定" >}}
 
+{{< home-article-list section="youtube-studio" title="YouTube Studio" >}}
+
 {{< home-article-list section="game-troubleshooting" title="ゲームのトラブル一覧" >}}
 
 <section class="home-article-section">
